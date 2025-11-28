@@ -1,0 +1,7 @@
+{
+  "name": "VORTEX Event App",
+  "description": "Aplicación oficial para la fiesta de fin de año de VORTEX. Galería social, captura de fotos y agenda del evento.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
